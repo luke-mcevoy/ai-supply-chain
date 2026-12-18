@@ -1,5 +1,5 @@
 {
- "built_at": "2026-10-01T00:56:13.194Z",
+ "built_at": "2026-12-18T05:24:35.207Z",
  "draft": false,
  "stats": {
   "layers": {
@@ -13,7 +13,7 @@
    "linkage_fabs": "10 published (verified)",
    "materials": "40 published (verified)",
    "memory_packaging": "45 published (verified)",
-   "policy": "75 published (verified)",
+   "policy": "78 published (verified)",
    "power": "57 published (verified)",
    "systems": "39 published (verified)",
    "wafers_chemicals": "42 published (verified)"
@@ -23,13 +23,13 @@
   "unresolvedFlows": 1,
   "unsupportedHintsDropped": 24,
   "counts": {
-   "sources": 384,
+   "sources": 388,
    "companies": 151,
    "facilities": 231,
    "flows": 165,
    "financial_links": 152,
-   "controls": 53,
-   "gaps": 153,
+   "controls": 56,
+   "gaps": 154,
    "refinements": 8,
    "requirements": 42
   }
@@ -3594,6 +3594,54 @@
    "document_date": "2026-09-24",
    "accessed": "2026-09-27",
    "identifier": "91 FR 60505; FR Doc. 2026-19537",
+   "layer": "policy"
+  },
+  {
+   "id": "src:fr-2026-23529",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "publisher": "U.S. Department of Commerce, Bureau of Industry and Security",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "doc_type": "federal_register",
+   "tier": 1,
+   "document_date": "2026-11-19",
+   "accessed": "2026-12-18",
+   "identifier": "91 FR 74970; FR Doc. 2026-23529",
+   "layer": "policy"
+  },
+  {
+   "id": "src:fr-2026-23999",
+   "title": "Additions to the Entity List (Malaysia, Singapore, and Thailand)",
+   "publisher": "U.S. Department of Commerce, Bureau of Industry and Security",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+   "doc_type": "federal_register",
+   "tier": 1,
+   "document_date": "2026-11-25",
+   "accessed": "2026-12-18",
+   "identifier": "91 FR 76148; FR Doc. 2026-23999",
+   "layer": "policy"
+  },
+  {
+   "id": "src:fr-2026-25447",
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "publisher": "U.S. Department of Commerce, Bureau of Industry and Security",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "doc_type": "federal_register",
+   "tier": 1,
+   "document_date": "2026-12-15",
+   "accessed": "2026-12-18",
+   "identifier": "91 FR 82664; FR Doc. 2026-25447",
+   "layer": "policy"
+  },
+  {
+   "id": "src:fr-2026-24712",
+   "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "publisher": "U.S. Department of Commerce, Bureau of Industry and Security",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+   "doc_type": "federal_register",
+   "tier": 1,
+   "document_date": "2026-12-07",
+   "accessed": "2026-12-18",
+   "identifier": "91 FR 79933; FR Doc. 2026-24712",
    "layer": "policy"
   },
   {
@@ -30705,7 +30753,7 @@
    "applies_to": [
     "US"
    ],
-   "summary": "Import measure: minimum import price (MIP) program and an additional 15% ad valorem duty on listed polysilicon products from 2026-12-04 (issued 2026-08-06; not yet effective as of 2026-09-27).",
+   "summary": "Import measure: minimum import price (MIP) program and an additional 15% ad valorem duty on listed polysilicon products from 2026-12-04 (issued 2026-08-06). BIS published HTSUS heading clarifications that implement Proclamation 11052, effective December 4, 2026.",
    "evidence": [
     {
      "source": "src:fr-2026-16400",
@@ -30717,6 +30765,18 @@
      "source": "src:fr-2026-16400",
      "quote": "on or after 12:01 a.m. eastern time on December 4, 2026, imports of polysilicon and polysilicon derivatives specified in Annexes I and II to the proclamation shall be subject to the MIP program",
      "locator": "Clause (2)",
+     "supports": "effective_date"
+    },
+    {
+     "source": "src:fr-2026-24712",
+     "quote": "creates new heading numbers in subchapter III of chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS) that will be used to implement Proclamation 11052",
+     "locator": "SUMMARY",
+     "supports": "status"
+    },
+    {
+     "source": "src:fr-2026-24712",
+     "quote": "12:01 a.m. eastern time on December 4, 2026.",
+     "locator": "DATES",
      "supports": "effective_date"
     }
    ],
@@ -30756,6 +30816,177 @@
    ],
    "review": "verified",
    "review_note": "Citation, effective date, and evidentiary quotes verified verbatim against the primary document (Federal Register API/full text, eCFR, MOFCOM, government.nl, Taiwan ITA, or SEC EDGAR full-text search as applicable).",
+   "best_tier": 1,
+   "layer": "policy",
+   "source_layer": "policy"
+  },
+  {
+   "id": "ctl:us-bis-2026-11-remote-access-advanced-semiconductors",
+   "authority": "US-BIS",
+   "instrument": "Interim final rule: Addressing Remote Access to Advanced Semiconductors",
+   "citation": "91 FR 74970",
+   "effective_date": "2026-11-19",
+   "status": "in_force",
+   "items": [
+    "3A090 and 4A090 and corresponding .z items",
+    "advanced semiconductors exported to Indonesia, Malaysia, Singapore, Thailand, or Brazil",
+    "overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau"
+   ],
+   "applies_from": [
+    "US"
+   ],
+   "applies_to": [
+    "ID",
+    "MY",
+    "SG",
+    "TH",
+    "BR",
+    "*overseas data centers supplying D:5/Macau-headquartered companies"
+   ],
+   "summary": "Requires a license to export advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil, and restricts exports to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. Revises the license review policy for ECCNs 3A090 and 4A090.",
+   "evidence": [
+    {
+     "source": "src:fr-2026-23529",
+     "quote": "First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau.",
+     "locator": "SUMMARY",
+     "supports": "existence, relationship"
+    },
+    {
+     "source": "src:fr-2026-23529",
+     "quote": "a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil",
+     "locator": "SUMMARY",
+     "supports": "applies_to"
+    },
+    {
+     "source": "src:fr-2026-23529",
+     "quote": "This rule is effective November 19, 2026.",
+     "locator": "DATES",
+     "supports": "effective_date, status"
+    },
+    {
+     "source": "src:fr-2026-23529",
+     "quote": "licensing policy on items controlled under Export Control Classifications Numbers (ECCNs) 3A090 and 4A090",
+     "locator": "SUPPLEMENTARY INFORMATION",
+     "supports": "items"
+    }
+   ],
+   "review": "verified",
+   "review_note": "Citation, effective date, and evidentiary quotes checked verbatim against the Federal Register full text fetched 2026-12-18.",
+   "best_tier": 1,
+   "layer": "policy",
+   "source_layer": "policy"
+  },
+  {
+   "id": "ctl:us-bis-2026-11-entity-list-megaspeed",
+   "authority": "US-BIS",
+   "instrument": "Final rule: Additions to the Entity List",
+   "citation": "91 FR 76148",
+   "effective_date": "2026-11-23",
+   "status": "in_force",
+   "items": [
+    "all items subject to the EAR (presumption of denial)"
+   ],
+   "applies_from": [
+    "US"
+   ],
+   "applies_to": [
+    "MY",
+    "SG",
+    "TH"
+   ],
+   "summary": "Adds MSFusion, PT Megaspeed International, and Speedmatrix under Malaysia; Apex Enterprise Solutions, Megaspeed International, and Swiftdata under Singapore; and Megaspeed (Thailand) under Thailand. The rule cites the risk of diversion of advanced computing commodities. A license is required for all items subject to the EAR and is reviewed under a presumption of denial.",
+   "evidence": [
+    {
+     "source": "src:fr-2026-23999",
+     "quote": "by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand.",
+     "locator": "SUMMARY",
+     "supports": "existence, applies_to"
+    },
+    {
+     "source": "src:fr-2026-23999",
+     "quote": "MSFusion Sdn. Bhd., PT Megaspeed International, and Speedmatrix Sdn Bhd, under the destination of Malaysia",
+     "locator": "Entity List Decisions",
+     "supports": "named parties"
+    },
+    {
+     "source": "src:fr-2026-23999",
+     "quote": "These additions are being made because of the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to unauthorized end uses or end users.",
+     "locator": "Entity List Decisions",
+     "supports": "relationship"
+    },
+    {
+     "source": "src:fr-2026-23999",
+     "quote": "These entities will be added with a license requirement for all items subject to the EAR and licenses will be reviewed under a presumption of denial.",
+     "locator": "Entity List Decisions",
+     "supports": "items"
+    },
+    {
+     "source": "src:fr-2026-23999",
+     "quote": "This rule is effective November 23, 2026.",
+     "locator": "DATES",
+     "supports": "effective_date, status"
+    }
+   ],
+   "review": "verified",
+   "review_note": "Citation, effective date, and evidentiary quotes checked verbatim against the Federal Register full text fetched 2026-12-18.",
+   "best_tier": 1,
+   "layer": "policy",
+   "source_layer": "policy"
+  },
+  {
+   "id": "ctl:us-bis-2026-12-quantum-semiconductor-controls",
+   "authority": "US-BIS",
+   "instrument": "Interim final rule: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "citation": "91 FR 82664",
+   "effective_date": "2026-12-15",
+   "status": "in_force",
+   "items": [
+    "ECCN 3A004 (large-scale helium refrigeration systems)",
+    "ECCN 3D008 (Cryo-ECAD software)",
+    "ECCNs 6A004, 6A005, and 6C004 (ultra stable resonator cavities)",
+    "ECCNs 3D007 and 3E005 (backside power delivery software and technology)"
+   ],
+   "applies_from": [
+    "US"
+   ],
+   "applies_to": [
+    "*worldwide"
+   ],
+   "summary": "Imposes a worldwide licensing requirement on large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery software and technology.",
+   "evidence": [
+    {
+     "source": "src:fr-2026-25447",
+     "quote": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies",
+     "locator": "SUMMARY",
+     "supports": "existence, applies_to"
+    },
+    {
+     "source": "src:fr-2026-25447",
+     "quote": "Specifically, large-scale helium refrigeration systems are controlled under new ECCN 3A004. Cryo-ECAD software is added as new ECCN 3D008.",
+     "locator": "SUPPLEMENTARY INFORMATION",
+     "supports": "items"
+    },
+    {
+     "source": "src:fr-2026-25447",
+     "quote": "Controls on ultra stable resonator cavities and their components are added to the CCL as new item paragraphs .a.5 in existing ECCN 6A004, .d.7 and .e.4 in existing ECCN 6A005, and .g in existing ECCN 6C004.",
+     "locator": "SUPPLEMENTARY INFORMATION",
+     "supports": "items"
+    },
+    {
+     "source": "src:fr-2026-25447",
+     "quote": "Backside power delivery (BSPD) software and technology controls are added as new ECCNs 3D007 and 3E005.",
+     "locator": "SUPPLEMENTARY INFORMATION",
+     "supports": "items"
+    },
+    {
+     "source": "src:fr-2026-25447",
+     "quote": "This rule is effective December 15, 2026.",
+     "locator": "DATES",
+     "supports": "effective_date, status"
+    }
+   ],
+   "review": "verified",
+   "review_note": "Citation, effective date, and evidentiary quotes checked verbatim against the Federal Register full text fetched 2026-12-18.",
    "best_tier": 1,
    "layer": "policy",
    "source_layer": "policy"
@@ -32865,6 +33096,12 @@
    "topic": "Section 48D credits claimed by companies other than Intel",
    "why": "Only Intel's FY2025 10-K was checked for recognized Advanced Manufacturing Investment Credit amounts.",
    "would_need": "Micron, TI, GlobalFoundries, Amkor 10-K tax notes.",
+   "layer": "policy"
+  },
+  {
+   "topic": "Company-specific polysilicon onshoring agreements under Proclamation 11052",
+   "why": "BIS published application procedures on 2026-12-08 (91 FR notice 2026-24863) for manufacturers to seek a zero-duty onshoring agreement. No approved agreement naming a company on this map was in that notice.",
+   "would_need": "A Commerce announcement or company filing naming an approved onshoring agreement and the duty treatment.",
    "layer": "policy"
   },
   {

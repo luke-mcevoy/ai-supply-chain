@@ -1,0 +1,1653 @@
+{
+ "since": {
+  "federal_register": "2026-09-27",
+  "sec": "2026-09-27"
+ },
+ "checked": "2026-12-18",
+ "federal_register": [
+  {
+   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+   "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions.",
+   "document_number": "2026-25447",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+   "publication_date": "2026-12-15",
+   "type": "Rule",
+   "effective_on": "2026-12-15"
+  },
+  {
+   "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+   "abstract": "This notice announces the procedures for companies that manufacture Polysilicon and Polysilicon Derivatives to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore manufacturing of such products in the United States. Companies with approved onshoring agreements are eligible for zero percent duty rate for imports of their Polysilicon Products.",
+   "document_number": "2026-24863",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+   "publication_date": "2026-12-08",
+   "type": "Notice",
+   "effective_on": null
+  },
+  {
+   "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+   "abstract": "This notice issues clarifications to modify certain existing heading numbers and article descriptions and creates new heading numbers in subchapter III of chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS) that will be used to implement Proclamation 11052 of August 6, 2026, \"Adjusting Imports of Polysilicon and Its Derivatives Into the United States\" (Proclamation). This notice also modifies a note in subchapter III of chapter 99 of the HTSUS to clarify the conditions under which the additional polysilicon specific tariffs may be modified for polysilicon importers. Finally, this notice modifies subchapter III of chapter 99 of the HTSUS to exclude products subject to additional duties imposed pursuant to the Proclamation from the additional duties imposed pursuant to Section 301(b) and Section 304(a) of the Trade Act of 1974, as amended, on July 24, 2026 (91 FR 47318). For clarity, updated Annexes I and II incorporating these changes are attached to this notice.",
+   "document_number": "2026-24712",
+   "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+   "publication_date": "2026-12-07",
+   "type": "Notice",
+   "effective_on": "2026-12-04"
+  },
+  {
+   "title": "Additions to the Entity List",
+   "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand. These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States.",
+   "document_number": "2026-23999",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+   "publication_date": "2026-11-25",
+   "type": "Rule",
+   "effective_on": "2026-11-23"
+  },
+  {
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "abstract": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data centers, foreign foundries, and chip exporters are required to perform robust due diligence on their customers, including any direct or indirect ownership or control by persons in Country Group D:5 or Macau, as part of complying with this new control. The license requirement will not apply to commercial recommender systems, such as those used by online retailers or social media companies, as these functions do not pose the same national security threat. Second, in addition to the current license requirements for advanced semiconductors, a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil (and any additional country designated by the Secretary of Commerce, in consultation with the Secretary of State or the Assistant to the President for National Security Affairs)--countries which present a higher-than-normal risk of diversion. The license requirement for these five countries will not apply to semiconductors destined to companies headquartered in, or whose ultimate parent company is headquartered in, the United States, provided certain reporting requirements are met. Commerce will be actively monitoring for countries that tolerate evasion of this IFR and will consider a range of consequences for such countries, such as import restrictions, new license requirements on advanced semiconductor exports, downgrading the country's status in the U.S. export control regime, and Entity List designations and temporary export prohibitions for foreign persons involved in such activities. Third, this IFR amends the presumptions which front-end chips fabricators and chip packagers face when exporting advanced-node logic chips. These amendments reduce the number of pathways to overcome the presumptions for chip designers located in destinations which face a license requirement for SI chips. This change gives the U.S. government critical oversight over companies headquartered in certain countries that seek to leverage advanced semiconductor production capabilities in third countries. Finally, the IFR formally rescinds the regulations implementing the Biden-era AI Diffusion Rule. The AI Diffusion Rule has never been enforced. The regulatory changes in this rule formalize the rescission of the AI Diffusion Rule, which the Department of Commerce Bureau of Industry and Security (BIS) announced in May 2025.",
+   "document_number": "2026-23529",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+   "publication_date": "2026-11-19",
+   "type": "Rule",
+   "effective_on": "2026-11-19"
+  },
+  {
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Application Process To Waive the Import Qualification Criteria Measures To Restrict Stockpiling of Polysilicon and Polysilicon Derivatives",
+   "abstract": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment on the OMB approved emergency collection for the Temporary Final Rule \"Measures To Restrict Stockpiling of Polysilicon and Polysilicon Derivatives Under Proclamation 11052\" (September 24, 2026, 91 FR 60505).",
+   "document_number": "2026-22726",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22726/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+   "publication_date": "2026-11-06",
+   "type": "Notice",
+   "effective_on": null
+  }
+ ],
+ "sec_filings": [
+  {
+   "company": "co:synopsys",
+   "name": "SYNOPSYS INC",
+   "form": "10-K",
+   "filed": "2026-12-17",
+   "description": "10-K",
+   "accession": "0000883241-26-000027",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
+  },
+  {
+   "company": "co:synopsys",
+   "name": "SYNOPSYS INC",
+   "form": "8-K",
+   "filed": "2026-12-17",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0001193125-26-500401",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm"
+  },
+  {
+   "company": "co:photronics",
+   "name": "PHOTRONICS INC",
+   "form": "10-K",
+   "filed": "2026-12-17",
+   "description": "10-K",
+   "accession": "0001140361-26-048501",
+   "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126048501/ef20083462_10k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-12-17",
+   "description": "6-K",
+   "accession": "0001046179-26-000878",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+  },
+  {
+   "company": "co:core-scientific",
+   "name": "Core Scientific, Inc./tx",
+   "form": "8-K",
+   "filed": "2026-12-17",
+   "items": "7.01",
+   "description": "8-K",
+   "accession": "0001839341-26-000035",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/core-20261216.htm"
+  },
+  {
+   "company": "co:broadcom",
+   "name": "Broadcom Inc.",
+   "form": "10-K",
+   "filed": "2026-12-16",
+   "description": "10-K",
+   "accession": "0001730168-26-000094",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-12-16",
+   "description": "6-K",
+   "accession": "0001046179-26-000876",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
+  },
+  {
+   "company": "co:oracle",
+   "name": "ORACLE CORP",
+   "form": "10-Q",
+   "filed": "2026-12-15",
+   "description": "10-Q",
+   "accession": "0001193125-26-497485",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "company": "co:x-energy",
+   "name": "X-Energy, Inc.",
+   "form": "8-K",
+   "filed": "2026-12-15",
+   "items": "5.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0002088896-26-000015",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/xe-20261213.htm"
+  },
+  {
+   "company": "co:galaxy-digital",
+   "name": "Galaxy Digital Inc.",
+   "form": "8-K",
+   "filed": "2026-12-15",
+   "items": "7.01",
+   "description": "8-K",
+   "accession": "0001859392-26-000119",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000119/glxy-20261215.htm"
+  },
+  {
+   "company": "co:oracle",
+   "name": "ORACLE CORP",
+   "form": "8-K",
+   "filed": "2026-12-14",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-495937",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+  },
+  {
+   "company": "co:coreweave",
+   "name": "CoreWeave, Inc.",
+   "form": "8-K",
+   "filed": "2026-12-14",
+   "items": "1.01,2.03,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001769628-26-000496",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "8-K",
+   "filed": "2026-12-14",
+   "items": "1.01,2.03,9.01",
+   "description": "8-K",
+   "accession": "0001493152-26-056589",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm"
+  },
+  {
+   "company": "co:hpe",
+   "name": "Hewlett Packard Enterprise Co",
+   "form": "10-K",
+   "filed": "2026-12-14",
+   "description": "10-K",
+   "accession": "0001645590-26-000100",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm"
+  },
+  {
+   "company": "co:globalfoundries",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "form": "6-K",
+   "filed": "2026-12-14",
+   "description": "6-K",
+   "accession": "0001709048-26-000275",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm"
+  },
+  {
+   "company": "co:applied-materials",
+   "name": "APPLIED MATERIALS INC /DE",
+   "form": "10-K",
+   "filed": "2026-12-11",
+   "description": "10-K",
+   "accession": "0001628280-26-078645",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+  },
+  {
+   "company": "co:marvell",
+   "name": "Marvell Technology, Inc.",
+   "form": "8-K",
+   "filed": "2026-12-10",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001628280-26-078397",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-12-10",
+   "description": "6-K",
+   "accession": "0001046179-26-000870",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+  },
+  {
+   "company": "co:globalfoundries",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "form": "6-K",
+   "filed": "2026-12-10",
+   "description": "6-K",
+   "accession": "0001709048-26-000270",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000270/a6-ksiaxdec2026.htm"
+  },
+  {
+   "company": "co:coreweave",
+   "name": "CoreWeave, Inc.",
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001769628-26-000490",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+  },
+  {
+   "company": "co:nvidia",
+   "name": "NVIDIA CORP",
+   "form": "10-Q",
+   "filed": "2026-12-09",
+   "description": "10-Q",
+   "accession": "0001045810-26-000101",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  },
+  {
+   "company": "co:broadcom",
+   "name": "Broadcom Inc.",
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001730168-26-000089",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+  },
+  {
+   "company": "co:dominion",
+   "name": "DOMINION ENERGY, INC",
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "items": "7.01,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-491306",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526491306/d188810d8k.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "8-K",
+   "filed": "2026-12-08",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001493152-26-055870",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm"
+  },
+  {
+   "company": "co:dell",
+   "name": "Dell Technologies Inc.",
+   "form": "10-Q",
+   "filed": "2026-12-08",
+   "description": "10-Q",
+   "accession": "0001571996-26-000054",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "8-K",
+   "filed": "2026-12-07",
+   "items": "7.01,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001493152-26-055548",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm"
+  },
+  {
+   "company": "co:photronics",
+   "name": "PHOTRONICS INC",
+   "form": "8-K",
+   "filed": "2026-12-07",
+   "items": "1.01,2.03",
+   "description": "CURRENT REPORT FILING",
+   "accession": "0000810136-26-000009",
+   "url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000009/plab-20261201.htm"
+  },
+  {
+   "company": "co:amazon",
+   "name": "AMAZON COM INC",
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "items": "8.01,9.01",
+   "description": "FORM 8-K",
+   "accession": "0001104659-26-134848",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "items": "7.01,9.01",
+   "description": "8-K",
+   "accession": "0000783325-26-000117",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/wec-20261204.htm"
+  },
+  {
+   "company": "co:nextera",
+   "name": "NEXTERA ENERGY INC",
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0000753308-26-000092",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm"
+  },
+  {
+   "company": "co:nextera",
+   "name": "NEXTERA ENERGY INC",
+   "form": "8-K",
+   "filed": "2026-12-02",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0000753308-26-000090",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm"
+  },
+  {
+   "company": "co:marvell",
+   "name": "Marvell Technology, Inc.",
+   "form": "10-Q",
+   "filed": "2026-12-01",
+   "description": "FORM 10-Q",
+   "accession": "0001835632-26-000034",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+  },
+  {
+   "company": "co:x-energy",
+   "name": "X-Energy, Inc.",
+   "form": "8-K",
+   "filed": "2026-12-01",
+   "items": "5.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0002088896-26-000008",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000008/xe-20261130.htm"
+  },
+  {
+   "company": "co:linde",
+   "name": "LINDE PLC",
+   "form": "8-K",
+   "filed": "2026-12-01",
+   "items": "1.01,2.03,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-483696",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm"
+  },
+  {
+   "company": "co:core-scientific",
+   "name": "Core Scientific, Inc./tx",
+   "form": "8-K",
+   "filed": "2026-11-30",
+   "items": "1.01,2.03,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001839341-26-000033",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "8-K",
+   "filed": "2026-11-27",
+   "items": "7.01,9.01",
+   "description": "8-K",
+   "accession": "0001144879-26-000069",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apld-20261125.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-25",
+   "description": "6-K",
+   "accession": "0001046179-26-000807",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-25",
+   "description": "6-K",
+   "accession": "0001046179-26-000805",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm"
+  },
+  {
+   "company": "co:alphabet",
+   "name": "Alphabet Inc.",
+   "form": "8-K",
+   "filed": "2026-11-24",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-475973",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "8-K",
+   "filed": "2026-11-24",
+   "items": "1.01,3.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001493152-26-054002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-23",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0001628280-26-075541",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm"
+  },
+  {
+   "company": "co:arm",
+   "name": "ARM HOLDINGS PLC /UK",
+   "form": "6-K",
+   "filed": "2026-11-23",
+   "description": "6-K",
+   "accession": "0001973239-26-000155",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm"
+  },
+  {
+   "company": "co:hpe",
+   "name": "Hewlett Packard Enterprise Co",
+   "form": "8-K",
+   "filed": "2026-11-23",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001645590-26-000097",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "8-K",
+   "filed": "2026-11-20",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0000783325-26-000112",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000112/wec-20261119.htm"
+  },
+  {
+   "company": "co:dominion",
+   "name": "DOMINION ENERGY, INC",
+   "form": "8-K",
+   "filed": "2026-11-20",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0001193125-26-469339",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526469339/d173220d8k.htm"
+  },
+  {
+   "company": "co:sb-energy",
+   "name": "SB Energy, Inc.",
+   "form": "S-1/A",
+   "filed": "2026-11-19",
+   "description": "S-1/A",
+   "accession": "0001628280-26-075026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm"
+  },
+  {
+   "company": "co:air-products",
+   "name": "Air Products & Chemicals, Inc.",
+   "form": "10-K",
+   "filed": "2026-11-19",
+   "description": "10-K",
+   "accession": "0000002969-26-000050",
+   "url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm"
+  },
+  {
+   "company": "co:coherent",
+   "name": "COHERENT CORP.",
+   "form": "8-K",
+   "filed": "2026-11-19",
+   "items": "7.01",
+   "description": "8-K",
+   "accession": "0001193125-26-467737",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm"
+  },
+  {
+   "company": "co:hpe",
+   "name": "Hewlett Packard Enterprise Co",
+   "form": "8-K",
+   "filed": "2026-11-18",
+   "items": "1.01,5.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001645590-26-000092",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm"
+  },
+  {
+   "company": "co:air-products",
+   "name": "Air Products & Chemicals, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-18",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-467126",
+   "url": "https://www.sec.gov/Archives/edgar/data/2969/000119312526467126/d136262d8k.htm"
+  },
+  {
+   "company": "co:oklo",
+   "name": "Oklo Inc.",
+   "form": "8-K",
+   "filed": "2026-11-17",
+   "items": "1.01,9.01",
+   "description": "8-K",
+   "accession": "0001849056-26-000055",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm"
+  },
+  {
+   "company": "co:sanmina",
+   "name": "SANMINA CORP",
+   "form": "10-K",
+   "filed": "2026-11-17",
+   "description": "10-K",
+   "accession": "0000897723-26-000048",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
+  },
+  {
+   "company": "co:vistra",
+   "name": "Vistra Corp.",
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "items": "7.01",
+   "description": "8-K",
+   "accession": "0001140361-26-044139",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm"
+  },
+  {
+   "company": "co:dominion",
+   "name": "DOMINION ENERGY, INC",
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-462496",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526462496/d157968d8k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-13",
+   "description": "6-K",
+   "accession": "0001046179-26-000801",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-12",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-458525",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm"
+  },
+  {
+   "company": "co:coreweave",
+   "name": "CoreWeave, Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-12",
+   "description": "10-Q",
+   "accession": "0001769628-26-000465",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+  },
+  {
+   "company": "co:talen",
+   "name": "Talen Energy Corp",
+   "form": "8-K",
+   "filed": "2026-11-12",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0001622536-26-000088",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000088/tln-20261109.htm"
+  },
+  {
+   "company": "co:x-energy",
+   "name": "X-Energy, Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-12",
+   "description": "10-Q",
+   "accession": "0001193125-26-456659",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm"
+  },
+  {
+   "company": "co:linde",
+   "name": "LINDE PLC",
+   "form": "8-K",
+   "filed": "2026-11-12",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-458288",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526458288/d147693d8k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-12",
+   "description": "6-K",
+   "accession": "0001046179-26-000800",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm"
+  },
+  {
+   "company": "co:entegris",
+   "name": "ENTEGRIS INC",
+   "form": "8-K",
+   "filed": "2026-11-10",
+   "items": "7.01,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001140361-26-042892",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000114036126042892/ef20085135_8k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-10",
+   "description": "6-K",
+   "accession": "0001046179-26-000797",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-11-10",
+   "description": "6-K",
+   "accession": "0001046179-26-000796",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm"
+  },
+  {
+   "company": "co:texas-instruments",
+   "name": "TEXAS INSTRUMENTS INC",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-453606",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312526453606/d180182d8k.htm"
+  },
+  {
+   "company": "co:constellation",
+   "name": "Constellation Energy Corp",
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "description": "10-Q",
+   "accession": "0001868275-26-000119",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm"
+  },
+  {
+   "company": "co:constellation",
+   "name": "Constellation Energy Corp",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001868275-26-000116",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm"
+  },
+  {
+   "company": "co:vistra",
+   "name": "Vistra Corp.",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001140361-26-042795",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm"
+  },
+  {
+   "company": "co:vistra",
+   "name": "Vistra Corp.",
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "description": "10-Q",
+   "accession": "0001692819-26-000025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+  },
+  {
+   "company": "co:nisource",
+   "name": "NISOURCE INC.",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-453603",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111711/000119312526453603/d166935d8k.htm"
+  },
+  {
+   "company": "co:galaxy-digital",
+   "name": "Galaxy Digital Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "description": "10-Q",
+   "accession": "0001859392-26-000112",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm"
+  },
+  {
+   "company": "co:sanmina",
+   "name": "SANMINA CORP",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0000897723-26-000044",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000044/sanm-20261027.htm"
+  },
+  {
+   "company": "co:kla",
+   "name": "KLA CORP",
+   "form": "8-K",
+   "filed": "2026-11-06",
+   "items": "5.07,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-451824",
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/d76372d8k.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "8-K",
+   "filed": "2026-11-06",
+   "items": "7.01,8.01,9.01",
+   "description": "8-K",
+   "accession": "0000783325-26-000109",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000109/wec-20261105.htm"
+  },
+  {
+   "company": "co:mp-materials",
+   "name": "MP Materials Corp. / DE",
+   "form": "10-Q",
+   "filed": "2026-11-06",
+   "description": "10-Q",
+   "accession": "0001801368-26-000057",
+   "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+  },
+  {
+   "company": "co:supermicro",
+   "name": "Super Micro Computer, Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-06",
+   "description": "10-Q",
+   "accession": "0001375365-26-000027",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+  },
+  {
+   "company": "co:oklo",
+   "name": "Oklo Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-06",
+   "description": "10-Q",
+   "accession": "0001628280-26-071319",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-450074",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm"
+  },
+  {
+   "company": "co:alphabet",
+   "name": "Alphabet Inc.",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-449835",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm"
+  },
+  {
+   "company": "co:lam-research",
+   "name": "LAM RESEARCH CORP",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "5.07,8.01,9.01",
+   "description": "8-K",
+   "accession": "0000707549-26-000057",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-11-05",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002959",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002959/eh260852179_6k.htm"
+  },
+  {
+   "company": "co:nextera",
+   "name": "NEXTERA ENERGY INC",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0000753308-26-000084",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000084/nee-20261105.htm"
+  },
+  {
+   "company": "co:vistra",
+   "name": "Vistra Corp.",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "2.01,2.03,3.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001140361-26-042013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_8k.htm"
+  },
+  {
+   "company": "co:core-scientific",
+   "name": "Core Scientific, Inc./tx",
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "description": "10-Q",
+   "accession": "0001839341-26-000030",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm"
+  },
+  {
+   "company": "co:core-scientific",
+   "name": "Core Scientific, Inc./tx",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001839341-26-000028",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/core-20261105.htm"
+  },
+  {
+   "company": "co:oracle",
+   "name": "ORACLE CORP",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-447507",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm"
+  },
+  {
+   "company": "co:microsoft",
+   "name": "MICROSOFT CORP",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-447173",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
+  },
+  {
+   "company": "co:amd",
+   "name": "ADVANCED MICRO DEVICES INC",
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "description": "10-Q",
+   "accession": "0000002488-26-000191",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+  },
+  {
+   "company": "co:arm",
+   "name": "ARM HOLDINGS PLC /UK",
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "description": "6-K",
+   "accession": "0001973239-26-000142",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm"
+  },
+  {
+   "company": "co:arm",
+   "name": "ARM HOLDINGS PLC /UK",
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "description": "6-K",
+   "accession": "0001973239-26-000141",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/arm-20261104.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "8.01,9.01",
+   "description": "FORM 8-K",
+   "accession": "0001104659-26-122773",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000110465926122773/tm2628873d4_8k.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "8.01,9.01",
+   "description": "FORM 8-K",
+   "accession": "0001104659-26-122408",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000110465926122408/tm2628873d2_8k.htm"
+  },
+  {
+   "company": "co:hpe",
+   "name": "Hewlett Packard Enterprise Co",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "7.01",
+   "description": "8-K",
+   "accession": "0001645590-26-000087",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000087/hpe-20261104.htm"
+  },
+  {
+   "company": "co:arista",
+   "name": "Arista Networks, Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "description": "10-Q",
+   "accession": "0001596532-26-000254",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+  },
+  {
+   "company": "co:globalfoundries",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "description": "6-K",
+   "accession": "0001709048-26-000261",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/gfs-20260930.htm"
+  },
+  {
+   "company": "co:globalfoundries",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "description": "6-K",
+   "accession": "0001709048-26-000259",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/form6-kshellxearningsrelea.htm"
+  },
+  {
+   "company": "co:coherent",
+   "name": "COHERENT CORP.",
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "description": "10-Q",
+   "accession": "0000820318-26-000023",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm"
+  },
+  {
+   "company": "co:coherent",
+   "name": "COHERENT CORP.",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-447200",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm"
+  },
+  {
+   "company": "co:amd",
+   "name": "ADVANCED MICRO DEVICES INC",
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0000002488-26-000188",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm"
+  },
+  {
+   "company": "co:ichor",
+   "name": "ICHOR HOLDINGS, LTD.",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "description": "10-Q",
+   "accession": "0001652535-26-000078",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000078/ichr-20260925.htm"
+  },
+  {
+   "company": "co:formfactor",
+   "name": "FORMFACTOR INC",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "description": "10-Q",
+   "accession": "0001039399-26-000043",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000043/form-20260926.htm"
+  },
+  {
+   "company": "co:talen",
+   "name": "Talen Energy Corp",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "description": "10-Q",
+   "accession": "0001622536-26-000086",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm"
+  },
+  {
+   "company": "co:supermicro",
+   "name": "Super Micro Computer, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001375365-26-000026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm"
+  },
+  {
+   "company": "co:fabrinet",
+   "name": "Fabrinet",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "description": "10-Q",
+   "accession": "0001408710-26-000041",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm"
+  },
+  {
+   "company": "co:lumentum",
+   "name": "Lumentum Holdings Inc.",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "description": "10-Q",
+   "accession": "0001628280-26-069615",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm"
+  },
+  {
+   "company": "co:marvell",
+   "name": "Marvell Technology, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-02",
+   "items": "1.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-442717",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+  },
+  {
+   "company": "co:marvell",
+   "name": "Marvell Technology, Inc.",
+   "form": "8-K",
+   "filed": "2026-11-02",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-442714",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm"
+  },
+  {
+   "company": "co:entergy",
+   "name": "ENTERGY CORP /DE/",
+   "form": "10-Q",
+   "filed": "2026-11-02",
+   "description": "10-Q",
+   "accession": "0000065984-26-000325",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm"
+  },
+  {
+   "company": "co:entergy",
+   "name": "ENTERGY CORP /DE/",
+   "form": "8-K",
+   "filed": "2026-11-02",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0000065984-26-000322",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000322/etr-20261102.htm"
+  },
+  {
+   "company": "co:lumentum",
+   "name": "Lumentum Holdings Inc.",
+   "form": "8-K",
+   "filed": "2026-11-02",
+   "items": "1.01,5.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-442758",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169d8k.htm"
+  },
+  {
+   "company": "co:amazon",
+   "name": "AMAZON COM INC",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0001018724-26-000040",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "company": "co:teradyne",
+   "name": "TERADYNE, INC",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0001193125-26-441091",
+   "url": "https://www.sec.gov/Archives/edgar/data/97210/000119312526441091/ter-20260927.htm"
+  },
+  {
+   "company": "co:wec-energy",
+   "name": "WEC ENERGY GROUP, INC.",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0000783325-26-000107",
+   "url": "https://www.sec.gov/Archives/edgar/data/783325/000078332526000107/wec-20260930.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-30",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002897",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002897/eh260849343_6k-q0326.htm"
+  },
+  {
+   "company": "co:dominion",
+   "name": "DOMINION ENERGY, INC",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0001193125-26-440697",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526440697/d-20260930.htm"
+  },
+  {
+   "company": "co:celestica",
+   "name": "CELESTICA INC",
+   "form": "8-K",
+   "filed": "2026-10-30",
+   "items": "7.01,9.01",
+   "description": "8-K",
+   "accession": "0001030894-26-000054",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000054/cls-20261030.htm"
+  },
+  {
+   "company": "co:intel",
+   "name": "INTEL CORP",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0000050863-26-000191",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+  },
+  {
+   "company": "co:blue-owl",
+   "name": "BLUE OWL CAPITAL INC.",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "description": "10-Q",
+   "accession": "0001823945-26-000055",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000055/owl-20260930.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "items": "1.01,3.03,5.03,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-438017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm"
+  },
+  {
+   "company": "co:alphabet",
+   "name": "Alphabet Inc.",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "description": "10-Q",
+   "accession": "0001652044-26-000084",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+  },
+  {
+   "company": "co:kla",
+   "name": "KLA CORP",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "description": "10-Q",
+   "accession": "0000319201-26-000034",
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm"
+  },
+  {
+   "company": "co:corning",
+   "name": "CORNING INC /NY",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "description": "10-Q",
+   "accession": "0000024741-26-000279",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-29",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002887",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002887/eh260849449_6k.htm"
+  },
+  {
+   "company": "co:entegris",
+   "name": "ENTEGRIS INC",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "description": "10-Q",
+   "accession": "0001101302-26-000162",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000162/entg-20260926.htm"
+  },
+  {
+   "company": "co:linde",
+   "name": "LINDE PLC",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "description": "10-Q",
+   "accession": "0001628280-26-068079",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm"
+  },
+  {
+   "company": "co:blue-owl",
+   "name": "BLUE OWL CAPITAL INC.",
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001823945-26-000050",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000050/owl-20261029.htm"
+  },
+  {
+   "company": "co:oracle",
+   "name": "ORACLE CORP",
+   "form": "8-K",
+   "filed": "2026-10-28",
+   "items": "7.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-435853",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm"
+  },
+  {
+   "company": "co:microsoft",
+   "name": "MICROSOFT CORP",
+   "form": "8-K",
+   "filed": "2026-10-28",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-436149",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm"
+  },
+  {
+   "company": "co:microsoft",
+   "name": "MICROSOFT CORP",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "description": "10-Q",
+   "accession": "0001193125-26-436133",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+  },
+  {
+   "company": "co:cadence",
+   "name": "CADENCE DESIGN SYSTEMS INC",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "description": "10-Q",
+   "accession": "0000813672-26-000121",
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm"
+  },
+  {
+   "company": "co:ultra-clean",
+   "name": "Ultra Clean Holdings, Inc.",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "description": "10-Q",
+   "accession": "0001628280-26-067880",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm"
+  },
+  {
+   "company": "co:ge-vernova",
+   "name": "GE Vernova Inc.",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "description": "10-Q",
+   "accession": "0001996810-26-000163",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm"
+  },
+  {
+   "company": "co:nisource",
+   "name": "NISOURCE INC.",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "description": "10-Q",
+   "accession": "0001111711-26-000100",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
+  },
+  {
+   "company": "co:broadcom",
+   "name": "Broadcom Inc.",
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "items": "2.03",
+   "description": "8-K",
+   "accession": "0001193125-26-434271",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+  },
+  {
+   "company": "co:celestica",
+   "name": "CELESTICA INC",
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "items": "7.01,9.01",
+   "description": "FORM 8-K",
+   "accession": "0001104659-26-118978",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926118978/tm2628147d1_8k.htm"
+  },
+  {
+   "company": "co:amkor",
+   "name": "AMKOR TECHNOLOGY, INC.",
+   "form": "10-Q",
+   "filed": "2026-10-27",
+   "description": "10-Q",
+   "accession": "0001047127-26-000052",
+   "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm"
+  },
+  {
+   "company": "co:galaxy-digital",
+   "name": "Galaxy Digital Inc.",
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "items": "2.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001859392-26-000108",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/glxy-20261027.htm"
+  },
+  {
+   "company": "co:cadence",
+   "name": "CADENCE DESIGN SYSTEMS INC",
+   "form": "8-K",
+   "filed": "2026-10-26",
+   "items": "2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0000813672-26-000116",
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cdns-20261023.htm"
+  },
+  {
+   "company": "co:applied-materials",
+   "name": "APPLIED MATERIALS INC /DE",
+   "form": "8-K",
+   "filed": "2026-10-26",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001628280-26-067303",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-26",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002840",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002840/eh260847746_6k.htm"
+  },
+  {
+   "company": "co:celestica",
+   "name": "CELESTICA INC",
+   "form": "10-Q",
+   "filed": "2026-10-26",
+   "description": "10-Q",
+   "accession": "0001030894-26-000050",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm"
+  },
+  {
+   "company": "co:marvell",
+   "name": "Marvell Technology, Inc.",
+   "form": "8-K",
+   "filed": "2026-10-23",
+   "items": "1.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-430424",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526430424/d147430d8k.htm"
+  },
+  {
+   "company": "co:texas-instruments",
+   "name": "TEXAS INSTRUMENTS INC",
+   "form": "10-Q",
+   "filed": "2026-10-23",
+   "description": "10-Q",
+   "accession": "0000097476-26-000169",
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+  },
+  {
+   "company": "co:jabil",
+   "name": "JABIL INC",
+   "form": "10-K",
+   "filed": "2026-10-23",
+   "description": "10-K",
+   "accession": "0001628280-26-067038",
+   "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "description": "10-Q",
+   "accession": "0001628280-26-066773",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+  },
+  {
+   "company": "co:lam-research",
+   "name": "LAM RESEARCH CORP",
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "description": "10-Q",
+   "accession": "0000707549-26-000054",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-10-22",
+   "description": "6-K",
+   "accession": "0001046179-26-000728",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000728/tsm-monthend6kx20261022.htm"
+  },
+  {
+   "company": "co:meta",
+   "name": "Meta Platforms, Inc.",
+   "form": "8-K",
+   "filed": "2026-10-21",
+   "items": "1.01,2.02,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001628280-26-066700",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-21",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002797",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002797/eh260846168_6k.htm"
+  },
+  {
+   "company": "co:nextera",
+   "name": "NEXTERA ENERGY INC",
+   "form": "10-Q",
+   "filed": "2026-10-21",
+   "description": "10-Q",
+   "accession": "0000753308-26-000081",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/nee-20260930.htm"
+  },
+  {
+   "company": "co:nisource",
+   "name": "NISOURCE INC.",
+   "form": "8-K",
+   "filed": "2026-10-16",
+   "items": "2.03,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-423375",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111711/000119312526423375/d114059d8k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-10-15",
+   "description": "6-K",
+   "accession": "0001046179-26-000726",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
+  },
+  {
+   "company": "co:blue-owl",
+   "name": "BLUE OWL CAPITAL INC.",
+   "form": "8-K",
+   "filed": "2026-10-15",
+   "items": "1.01,2.03,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-422905",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823945/000119312526422905/d901314d8k.htm"
+  },
+  {
+   "company": "co:asml",
+   "name": "ASML HOLDING NV",
+   "form": "6-K",
+   "filed": "2026-10-14",
+   "description": "6-K",
+   "accession": "0001628280-26-065813",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+  },
+  {
+   "company": "co:entegris",
+   "name": "ENTEGRIS INC",
+   "form": "8-K",
+   "filed": "2026-10-14",
+   "items": "8.01",
+   "description": "8-K",
+   "accession": "0001101302-26-000154",
+   "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000154/entg-20261014.htm"
+  },
+  {
+   "company": "co:globalfoundries",
+   "name": "GLOBALFOUNDRIES Inc.",
+   "form": "6-K",
+   "filed": "2026-10-14",
+   "description": "6-K",
+   "accession": "0001709048-26-000252",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000252/a2026-10form6xk.htm"
+  },
+  {
+   "company": "co:formfactor",
+   "name": "FORMFACTOR INC",
+   "form": "8-K",
+   "filed": "2026-10-13",
+   "items": "3.02,7.01,9.01",
+   "description": "8-K",
+   "accession": "0001039399-26-000037",
+   "url": "https://www.sec.gov/Archives/edgar/data/1039399/000103939926000037/form-20261006.htm"
+  },
+  {
+   "company": "co:micron",
+   "name": "MICRON TECHNOLOGY INC",
+   "form": "10-K",
+   "filed": "2026-10-09",
+   "description": "10-K",
+   "accession": "0000723125-26-000023",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-08",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002704",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002704/eh260840501_6k.htm"
+  },
+  {
+   "company": "co:tsmc",
+   "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+   "form": "6-K",
+   "filed": "2026-10-08",
+   "description": "6-K",
+   "accession": "0001046179-26-000680",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000680/tsm-revenue20261008.htm"
+  },
+  {
+   "company": "co:applied-digital",
+   "name": "Applied Digital Corp.",
+   "form": "10-Q",
+   "filed": "2026-10-07",
+   "description": "10-Q",
+   "accession": "0001144879-26-000059",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm"
+  },
+  {
+   "company": "co:teck",
+   "name": "TECK RESOURCES LTD",
+   "form": "6-K",
+   "filed": "2026-10-07",
+   "description": "FORM 6-K",
+   "accession": "0000950142-26-002694",
+   "url": "https://www.sec.gov/Archives/edgar/data/886986/000095014226002694/eh260839946_6k.htm"
+  },
+  {
+   "company": "co:nextera",
+   "name": "NEXTERA ENERGY INC",
+   "form": "8-K",
+   "filed": "2026-10-06",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0000753308-26-000074",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000074/nee-20260922.htm"
+  },
+  {
+   "company": "co:synopsys",
+   "name": "SYNOPSYS INC",
+   "form": "8-K",
+   "filed": "2026-10-05",
+   "items": "8.01,9.01",
+   "description": "8-K",
+   "accession": "0001193125-26-413359",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm"
+  },
+  {
+   "company": "co:vistra",
+   "name": "Vistra Corp.",
+   "form": "8-K",
+   "filed": "2026-10-05",
+   "items": "1.01,2.03,9.01",
+   "description": "8-K",
+   "accession": "0001140361-26-038468",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm"
+  },
+  {
+   "company": "co:hpe",
+   "name": "Hewlett Packard Enterprise Co",
+   "form": "8-K",
+   "filed": "2026-09-30",
+   "items": "7.01,9.01",
+   "description": "8-K",
+   "accession": "0001645590-26-000084",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpe-20260930.htm"
+  },
+  {
+   "company": "co:talen",
+   "name": "Talen Energy Corp",
+   "form": "8-K",
+   "filed": "2026-09-29",
+   "items": "5.02,7.01,8.01,9.01",
+   "description": "8-K",
+   "accession": "0001622536-26-000074",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm"
+  }
+ ],
+ "failed": []
+}
