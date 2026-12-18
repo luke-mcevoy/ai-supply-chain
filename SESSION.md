@@ -98,3 +98,9 @@ Open: set FLY_API_TOKEN for auto-deploy; bump actions to Node-24 versions before
 
 ## 2026-10-01 — handoff
 Work continues in ~/Develop/Code/quantum-atlas. Full handoff for other agents (both repos): ~/Develop/Code/quantum-atlas/HANDOFF.md
+
+## 2026-12-18 — refresh: new BIS rules
+- refresh-check since 2026-09-27: 6 Federal Register documents, 167 SEC filings.
+- Published three verified controls from the Federal Register full text: remote access to advanced semiconductors (91 FR 74970, effective 2026-11-19), Entity List additions in Malaysia/Singapore/Thailand (91 FR 76148, effective 2026-11-23), and worldwide controls on helium refrigeration, Cryo-ECAD, resonator cavities, and backside power delivery (91 FR 82664, effective 2026-12-15).
+- Polysilicon Section 232 control updated with the 2026-12-07 HTSUS implementing notice (91 FR 79933). Onshoring-agreement procedures (2026-12-08) and the PRA notice recorded as a gap / skipped.
+- SEC filings were listed in data/refresh/candidates-2026-12-18.json and not incorporated. sec_last stays 2026-09-27.
